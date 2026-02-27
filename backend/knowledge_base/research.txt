@@ -1,0 +1,17 @@
+Abstract:
+Provides summary of the research paper.
+
+Introduction:
+Explains research problem and motivation.
+
+Methodology:
+Describes algorithms, models, or experiments used.
+
+Results:
+Shows performance metrics like accuracy, precision, recall.
+
+Limitations:
+Mentions constraints and areas for improvement.
+
+Future Work:
+Suggests improvements and next research directions.

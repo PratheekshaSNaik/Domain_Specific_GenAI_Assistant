@@ -1,0 +1,17 @@
+Common Technical Interview Topics:
+Data Structures, Algorithms, DBMS, Operating Systems, OOP.
+
+HR Interview:
+Focuses on communication, teamwork, and confidence.
+
+Aptitude Topics:
+Probability, Time and Work, Percentages, Logical Reasoning.
+
+Behavioral Questions:
+Tell me about yourself.
+Describe a challenge you faced.
+
+Interview Preparation Strategy:
+Revise core subjects.
+Practice coding daily.
+Prepare real-world examples.

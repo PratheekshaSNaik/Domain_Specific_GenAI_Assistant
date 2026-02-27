@@ -1,0 +1,21 @@
+Machine Learning:
+Machine learning is a subset of artificial intelligence that allows systems to learn patterns from data without explicit programming.
+
+Supervised Learning:
+Uses labeled data for training.
+Examples: Linear Regression, Decision Trees.
+
+Unsupervised Learning:
+Uses unlabeled data to find hidden patterns.
+Examples: K-Means Clustering.
+
+Overfitting:
+Occurs when a model performs well on training data but poorly on unseen data.
+
+Neural Networks:
+Contain input layer, hidden layers, and output layer.
+Used in deep learning tasks like image recognition.
+
+Bias-Variance Tradeoff:
+High bias leads to underfitting.
+High variance leads to overfitting.

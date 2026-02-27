@@ -1,0 +1,20 @@
+Syntax Error:
+Occurs when code violates programming language rules.
+
+Runtime Error:
+Occurs during program execution.
+
+IndexError:
+Occurs when accessing invalid index in list.
+
+TypeError:
+Occurs when incorrect data types are used.
+
+Debugging Steps:
+1. Read error message carefully.
+2. Check line number.
+3. Print intermediate values.
+4. Use try-except blocks.
+
+Best Practice:
+Always validate input before processing.

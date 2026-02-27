@@ -1,0 +1,20 @@
+Market Validation:
+Check if customers truly need the product.
+
+Problem-Solution Fit:
+Ensure the solution clearly solves a real problem.
+
+Revenue Model:
+Subscription, Commission, Ads, Freemium.
+
+Target Audience:
+Define specific customer segment.
+
+Scalability:
+Business should grow without proportional cost increase.
+
+Competition Analysis:
+Identify competitors and differentiate your product.
+
+Risk Factors:
+Financial risk, market risk, operational risk.
